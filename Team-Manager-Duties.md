@@ -10,4 +10,7 @@ This includes:
 * Assigning note-taker and timelord roles at large team meetings
 * Shipping the Weekly Ship on Friday
 
+### Team Manager assignments
 [Team Manager rotation](https://docs.google.com/spreadsheets/d/1eMvXJyxjq4Cf2j1OEpD66DcJvPH97g-XSqHda0Irl0c/edit#gid=0)
+
+If you are unable to fulfill the duties of the team manager in your assigned week, it is your responsibility to find a colleague who can swap with you.
