@@ -9,6 +9,7 @@ This includes:
 * Confirming collaboration time agenda per the Slack thread, and canceling if necessary
 * Assigning note-taker and timelord roles at large team meetings
 * Shipping the Weekly Ship on Friday
+* Passing the torch to the next team manager
 
 ### Team Manager assignments
 [Team Manager rotation](https://docs.google.com/spreadsheets/d/1eMvXJyxjq4Cf2j1OEpD66DcJvPH97g-XSqHda0Irl0c/edit#gid=0)
