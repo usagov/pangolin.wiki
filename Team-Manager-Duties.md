@@ -8,10 +8,10 @@ This includes:
 * Ensuring the agenda for the demo exists, if it is a demo week
 * Confirming collaboration time agenda per the Slack thread, and canceling if necessary
 * Assigning note-taker and timelord roles at large team meetings
-* Shipping the Weekly Ship on Friday
+* Doing the first draft and ultimately shipping the Weekly Ship on Friday
 * Passing the torch to the next Team Manager
 
-### Team Manager assignments
-[Team Manager rotation](https://docs.google.com/spreadsheets/d/1eMvXJyxjq4Cf2j1OEpD66DcJvPH97g-XSqHda0Irl0c/edit#gid=0)
+### Rotational Assignments
+[This sheet includes the Team Manager rotation and tracking for notetaker and timelord duties](https://docs.google.com/spreadsheets/d/1eMvXJyxjq4Cf2j1OEpD66DcJvPH97g-XSqHda0Irl0c/edit#gid=0)
 
 If you are unable to fulfill the duties of the team manager in your assigned week, it is your responsibility to find a colleague who can swap with you.
