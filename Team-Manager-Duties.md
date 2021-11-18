@@ -8,7 +8,7 @@ This includes:
 * Ensuring the agenda for the demo exists, if it is a demo week
 * Confirming collaboration time agenda per the Slack thread, and canceling if necessary
 * Assigning note-taker and timelord roles at large team meetings
-* Doing the first draft and ultimately shipping the Weekly Ship on Friday
+* Writing the first draft and ultimately shipping the Weekly Ship on Friday
 * Passing the torch to the next Team Manager
 
 ### Rotational Assignments
