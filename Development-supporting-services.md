@@ -33,6 +33,6 @@ Some other things we'll have to think about that TTS could provide help with tha
 * ATO
 * Accessibility audit and 508 compliance
 
-***
+## Resources
 
 A comprehensive index of TTS services, tools, and teams can be found [here](https://digital.gov/services/directory/).
