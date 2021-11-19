@@ -25,7 +25,7 @@ As we develop, we want to track what tooling and supporting services are needed 
 | Internationalization | translate and provide content in multiple languages | - | ? |
 | Customer support | provide email and phone based support | USA.gov's Contact Center | ? |
 
-`*` Authorized`` at a Low impact level<br/>
+`*` Authorized at a Low impact level<br/>
 `**` Conditionally authorized<br/>
 `***` There is an [extra compliance burden](https://cloud.gov/docs/services/external-domain-service/#compliance-impact) on each app that uses the CDN plan cloud.gov provides<br/>
 
