@@ -30,7 +30,9 @@ Some other things we'll have to think about that TTS could provide help with tha
 * Accessibility audit and 508 compliance
 
 `*` Authorized at a Low impact level
+
 `**` Conditionally authorized
+
 `***` There is an [extra compliance burden](https://cloud.gov/docs/services/external-domain-service/#compliance-impact) on each app that uses the CDN plan cloud.gov provides
 
 ## Notes
