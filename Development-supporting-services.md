@@ -12,7 +12,7 @@ As we develop, we want to track what tooling and supporting services are needed 
 | Design system | CSS, JS, and static assets representing brand and best practices | USWDS | - |
 | Analytics | tracking and understanding site visitors | [DAP](https://digital.gov/guides/dap/) | Google Analytics |
 | Monitoring | keep tabs on what's happening in our application | x | ? |
-| DNS | computer directions to our app | ? | AWS Route53 |
+| DNS | computer directions to our app | [.gov](https://home.dotgov.gov/) | AWS Route53 |
 | CDN | fast delivery of assets & protection against DDOS  |  [cloud.gov](https://cloud.gov/docs/services/external-domain-service/)*** | ? |
 | PaaS | all the things we need to host a web app, including servers, load balancers, databases, static asset storage, key management, logging, etc | cloud.gov | ? |
 | Email | communicate with users or agencies via email (eg notifications, delivering PDFs) | x | ? |
