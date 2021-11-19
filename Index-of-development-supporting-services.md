@@ -25,15 +25,13 @@ As we develop, we want to track what tooling and supporting services are needed 
 | Internationalization | translate and provide content in multiple languages | - | ? |
 | Customer support | provide email and phone based support | USA.gov's Contact Center | ? |
 
+`*` Authorized at a Low impact level
+`**` Conditionally authorized
+`***` There is an [extra compliance burden](https://cloud.gov/docs/services/external-domain-service/#compliance-impact) on each app that uses the CDN plan cloud.gov provides
+
 Some other things we'll have to think about that TTS could provide help with that aren't really software, but related:
 * ATO
 * Accessibility audit and 508 compliance
-
-`*` Authorized at a Low impact level
-
-`**` Conditionally authorized
-
-`***` There is an [extra compliance burden](https://cloud.gov/docs/services/external-domain-service/#compliance-impact) on each app that uses the CDN plan cloud.gov provides
 
 ## Notes
 A comprehensive index of TTS services, tools, and teams can be found [here](https://digital.gov/services/directory/).
