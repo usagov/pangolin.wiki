@@ -1,3 +1,7 @@
+### Team Admin
+* [Team Charter](https://docs.google.com/document/d/1KjYsD8z1iwXvwKVdBraQxlmEeUWFI4gzJBidvRoFwLQ/edit#heading=h.jl3j4vv7aq89), where we articulate how we work together
+* [Rotations](https://docs.google.com/spreadsheets/d/1eMvXJyxjq4Cf2j1OEpD66DcJvPH97g-XSqHda0Irl0c/edit#gid=0), including team manager, weekly ship, and meeting role responsibilities
+
 ### Research Questions
 [This doc](https://docs.google.com/document/d/1S3mIgw1A9my28uquEsuDpn6q4UsWIdTrAF420NuIDx0/edit#heading=h.8dptzt231whg) is where we record all of our big questions.
 
