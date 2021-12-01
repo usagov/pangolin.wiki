@@ -24,6 +24,8 @@ As we develop, we want to track what tooling and supporting services are needed 
 | User feedback | collect feedback from end users | Touchpoints | - |
 | Internationalization | translate and provide content in multiple languages | - | ? |
 | Customer support | provide email and phone based support | USA.gov's Contact Center | ? |
+| Payments | collect digital payments | pay.gov | ? |
+
 
 `*` Authorized at a Low impact level<br/>
 `**` Conditionally authorized<br/>
