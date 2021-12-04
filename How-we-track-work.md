@@ -38,7 +38,7 @@ The [`Delivery` project board](https://github.com/usagov/pangolin/projects/2) is
 
 ### `Icebox`
 
-This is where stories first appear on the delivery board. They could be stories at any stage: engineering-proposed tasks, bugs, drafts of user stories, stories that have been written after being on the `Done / Ready for Delivery` column in the `Discovery` board, etc.
+This is where stories first appear on the delivery board (both conceptually and automagically, thanks to our configured automation). They could be stories at any stage: engineering-proposed tasks, bugs, drafts of user stories, stories that have been written after being on the `Done / Ready for Delivery` column in the `Discovery` board, etc.
 
 The Product Manager is responsible for reviewing these stories and deciding which are in scope for the current phase of work based on the product vision, and collaborating with the engineers to decide which user stories, chores, and bugs from the Icebox to pull into and prioritize in the Backlog.
 
