@@ -34,7 +34,7 @@ Any ideas that are good, but that we are not ready to take on can be parked in t
 Delivery
 --------
 
-The `Delivery` board is where the Near team will track stories through the development, review, and deployment process.
+The [`Delivery` project board](https://github.com/usagov/pangolin/projects/2) is where the Near team will track stories through the development, review, and deployment process.
 
 ### `Icebox`
 
