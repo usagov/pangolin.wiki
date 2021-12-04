@@ -34,11 +34,19 @@ Any ideas that are good, but that we are not ready to take on can be parked in t
 Delivery
 --------
 
-The `Delivery` board is where the engineering team will track stories through the development and review process.
+The `Delivery` board is where the Near team will track stories through the development, review, and deployment process.
 
-### `To do`
+### `Icebox`
 
-Stories and tasks that are ready for development land in this column after being on the `Done / Ready for Delivery` column in the `Discovery` board. They should be prioritized with the most important stories at the top.
+This is where stories first appear on the delivery board. They could be stories at any stage: engineering-proposed tasks, bugs, drafts of user stories, stories that have been written after being on the `Done / Ready for Delivery` column in the `Discovery` board, etc.
+
+The Product Manager is responsible for reviewing these stories and deciding which are in scope for the current phase of work based on the product vision, and collaborating with the engineers to decide which user stories, chores, and bugs from the Icebox to pull into and prioritize in the Backlog.
+
+### `Backlog`
+
+This is a prioritized list of stories that are ready for development _and_ we are committing to doing in near-term land in this column. Most important ones should be at the top.
+
+Ideally the delivery team will review these stories in prioritized order in planning at beginning of the iteration, so that everyone has a shared understanding of the work to be done.
 
 ### `In progress`
 
